@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Poppins:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --font-body: "Nunito", sans-serif;
+  --font-heading: "Poppins", sans-serif;
+
+  --color-background: white;
+  --color-foreground: #1a1c20;
+  --color-primary: #f97316;
+  --color-primary-foreground: white;
+  --color-secondary: #fffaf5;
+  --color-secondary-foreground: #333;
+  --color-muted: #f3f4f6;
+  --color-muted-foreground: #6b7280;
+  --color-accent: #f97316;
+  --color-accent-foreground: white;
+  --color-border: #e5e7eb;
+  --color-input: #e5e7eb;
+  --color-ring: #f97316;
+}
+
+:root {
+  --primary: 25 95% 55%;
+  --primary-foreground: 0 0% 100%;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+/* Dark-premium mobile storefront theme scoped so Desktop light UI stays 100% preserved */
+.am3d-mobile-theme {
+  color-scheme: dark;
+  --am3d-bg: #121212;
+  --am3d-card: #1f1f1f;
+  --am3d-primary: #ffad47;
+  --am3d-accent: #f97316;
+  background-color: var(--am3d-bg);
+  color: #ffffff;
+  font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+.am3d-mobile-card {
+  background-color: var(--am3d-card, #1f1f1f);
+}
+
+.am3d-mobile-accent {
+  color: var(--am3d-primary, #ffad47);
+}
+
+.am3d-mobile-bg-accent {
+  background-color: var(--am3d-primary, #ffad47);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(25, 95%, 75%);
+  border-radius: 10px;
+}

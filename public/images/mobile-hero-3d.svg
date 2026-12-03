@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="studioGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#ffad47" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#f97316" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#121212" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vaseBody" x1="300" y1="220" x2="500" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffbe6b"/>
+      <stop offset="50%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="gantryMetal" x1="160" y1="90" x2="640" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2a2a2a"/>
+      <stop offset="50%" stop-color="#404040"/>
+      <stop offset="100%" stop-color="#1f1f1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#121212"/>
+  <rect width="800" height="600" fill="url(#studioGlow)"/>
+  <!-- Perspective build plate grid -->
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+    <path d="M120 490 H680 M155 450 H645 M190 410 H610 M225 370 H575"/>
+    <path d="M220 370 L130 510 M310 370 L270 510 M400 370 L400 510 M490 370 L530 510 M580 370 L670 510"/>
+  </g>
+  <!-- Print bed platform -->
+  <polygon points="180,470 620,470 680,520 120,520" fill="#1b1b1b" stroke="#ffad47" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Printer frame & gantry -->
+  <rect x="130" y="70" width="22" height="445" rx="6" fill="#202020" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="648" y="70" width="22" height="445" rx="6" fill="#202020" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="120" y="64" width="560" height="24" rx="6" fill="#242424" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="152" y="132" width="496" height="16" rx="4" fill="url(#gantryMetal)"/>
+  <!-- Extruder head -->
+  <rect x="366" y="114" width="68" height="58" rx="10" fill="#262626" stroke="#ffad47" stroke-width="2"/>
+  <rect x="382" y="172" width="36" height="20" rx="4" fill="#404040"/>
+  <polygon points="392,192 408,192 400,210" fill="#ffad47"/>
+  <!-- Hotend glowing tip -->
+  <circle cx="400" cy="212" r="5" fill="#fff2cc"/>
+  <circle cx="400" cy="212" r="14" fill="#ffad47" fill-opacity="0.25"/>
+  <!-- Geometric 3D printed spiral vase -->
+  <path d="M350 230 C332 290, 314 340, 326 405 C336 452, 355 478, 365 486 H435 C445 478, 464 452, 474 405 C486 340, 468 290, 450 230 Z" fill="url(#vaseBody)" stroke="#ffd79d" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- 3D layer lines on vase -->
+  <g stroke="#121212" stroke-opacity="0.28" stroke-width="2">
+    <path d="M346 254 Q400 264 454 254"/>
+    <path d="M337 284 Q400 295 463 284"/>
+    <path d="M329 314 Q400 326 471 314"/>
+    <path d="M324 344 Q400 356 476 344"/>
+    <path d="M323 374 Q400 386 477 374"/>
+    <path d="M327 404 Q400 416 473 404"/>
+    <path d="M337 434 Q400 446 463 434"/>
+    <path d="M350 462 Q400 472 450 462"/>
+  </g>
+  <!-- Rim ellipse -->
+  <ellipse cx="400" cy="230" rx="50" ry="11" fill="#1e1e1e" stroke="#ffd79d" stroke-width="2"/>
+  <!-- Subtle filament spool on top -->
+  <circle cx="240" cy="52" r="24" fill="#1c1c1c" stroke="#ffad47" stroke-opacity="0.5" stroke-width="3"/>
+  <circle cx="240" cy="52" r="8" fill="#121212"/>
+  <path d="M262 58 Q330 78 390 114" stroke="#ffad47" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="6 4"/>
+</svg>

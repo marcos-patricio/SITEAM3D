@@ -1,0 +1,8 @@
+{
+  "name": "AM3D Impressões",
+  "description": "Impressões 3D personalizadas, catálogo de peças decorativas, articulados, chaveiros, orçamentos sob medida e painel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

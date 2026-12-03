@@ -1,0 +1,32 @@
+# ----------------------------------------------------------------------
+# AM3D Impressões - Hostinger & LiteSpeed Web Server Configuration
+# ----------------------------------------------------------------------
+
+Options -Indexes
+
+AddDefaultCharset UTF-8
+
+<IfModule mod_headers.c>
+    # Security headers
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # 1. Never cache HTML documents to prevent ChunkLoadError when new versions deploy
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate, max-age=0"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+        Header set X-LiteSpeed-Cache-Control "no-cache"
+    </FilesMatch>
+
+    # 2. Long-term immutable caching for hashed assets
+    <FilesMatch "\.(js|css|woff|woff2|ttf|svg|png|jpg|jpeg|gif|webp|avif|ico)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+</IfModule>
+
+# Disable LiteSpeed automatic HTML caching so new chunk hashes load instantly
+<IfModule LiteSpeed>
+    CacheLookup off
+</IfModule>
